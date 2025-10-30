@@ -1,0 +1,27 @@
+# Scraping & Parsing
+scrapy
+beautifulsoup4
+requests
+
+# Distributed Tasks
+dask[complete]
+
+# Message Queue (RabbitMQ is simpler than Kafka)
+pika
+
+# Database
+pymongo
+
+# RAG & LLM
+llama-index
+llama-index-llms-openai
+llama-index-vector-stores-chroma
+chromadb
+python-dotenv
+
+# API
+fastapi
+uvicorn[standard]
+
+# Monitoring (Bonus)
+prometheus-client
